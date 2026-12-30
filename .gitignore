@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+python/
+
+# 运行时产生的日志与本机配置（避免误提交个人隐私）
+*.log
+config.json
+vidhub_test_config.json
+
+# MetaTube 二进制与缓存数据库（体积大，且缓存含个人刮削记录）
+tools/*.exe
+tools/config/metatube.db
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
